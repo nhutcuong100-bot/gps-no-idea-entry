@@ -1,7 +1,8 @@
 import os
 
-# GPS voice, one line: a cheerful reroute right after a missed exit.
-LINE = "You just missed the exit, but don't worry — in 200 metres, turn left into the car park of destiny, and I will pretend this was the plan all along."
+# GPS voice, one line: the device quits outright and leaves
+# directions to the next voice the driver hears — their own, asking a stranger.
+LINE = "I am done helping. The next voice giving you directions will be your own, asking a stranger."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
